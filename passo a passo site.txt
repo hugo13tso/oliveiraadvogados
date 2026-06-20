@@ -1,0 +1,130 @@
+================================================================================
+PASSO A PASSO - SITE OLIVEIRA ADVOGADOS
+================================================================================
+Data: 17/06/2026
+Status: Quase completo - último arquivo (oliveira-premium.html) precisa ser testado
+
+================================================================================
+1. OBJETIVO DO PROJETO
+================================================================================
+- Clone do design de https://www.forthetimes.law/
+- Site premium nível Awwwards para escritório fictício "Oliveira Advogados"
+- Tema escuro, cores neutras, animações modernas
+- Traduções: Português (pt-BR), Inglês (en), Espanhol (es)
+
+================================================================================
+2. FERRAMENTAS INSTALADAS
+================================================================================
+- skillui v1.3.4 (npm i -g skillui) - Extração de design de sites
+- designlang - Extração de sistema de design
+- PowerShell: usar prefixo "cmd /c" para rodar comandos npm/npx (política de execução bloqueia)
+
+================================================================================
+3. EXTRAÇÃO DE DESIGN (forthetimes.law)
+================================================================================
+Comando executado:
+  cmd /c "skillui --url https://www.forthetimes.law/#home --mode ultra"
+
+Arquivos gerados em: C:\Users\hugot\Documents\forthetimes-clone\forthetimes-design\
+- DESIGN.md - Sistema de design completo
+- SKILL.md - Instruções
+- CLAUDE.md - Configurações
+- Screenshots do site
+- Fonts extraídas
+
+Design tokens extraídos:
+- 20 cores
+- 3 famílias de fontes
+- 8 componentes
+- 17 animações
+- Grid baseline 4px
+
+================================================================================
+4. ARQUIVOS CRIADOS NA PASTA D:\siteadvocacia\
+================================================================================
+
+4.1 oliveira-premium.html (90KB) - ÚLTIMO / MAIS COMPLETO
+------------------------------------------------------------------------
+Efeitos premium incluídos:
+- Tela de loading animada
+- Cursor personalizado (seguir mouse)
+- Parallax background shapes (formas flutuantes)
+- Floating sidebar com ícones + tooltips (aparece no hover)
+- Scroll reveal animations (esquerda/direita/scale)
+- Animações de contadores (estatísticas)
+- Efeito 3D no logo
+- Fundo gradient animado
+- Service cards com efeito hover
+- Formulário de contato funcional
+- Google Maps embed
+- Menu mobile responsivo
+- Fontes: Inter + Cormorant Garamond
+- Imagens: Unsplash (confiáveis)
+
+4.2 oliveira-advogados.html (79KB)
+------------------------------------------------------------------------
+- Sistema de tradução completo (PT/EN/ES)
+- Floating sidebar
+- Slider de depoimentos com fotos
+- FAQ accordion
+- Todos os botões funcionais
+- data-i18n attributes + JS translations object
+
+4.3 index.html (53KB)
+------------------------------------------------------------------------
+- Primeira versão premium
+- Tela de loading
+- Cursor customizado
+- Scroll animations
+- Formulário de contato
+
+4.4 forthetimes-clone.html (41KB)
+------------------------------------------------------------------------
+- Clone direto da página de booking do forthetimes.law
+- Reserva de酒店/hotel
+
+4.5 Arquivos CSS/Config
+------------------------------------------------------------------------
+- variables.css - Custom properties CSS
+- tailwind.config.js - Configuração Tailwind
+- shadcn-theme.css - Tema shadcn/ui
+- design-tokens.json - Tokens de design JSON
+
+================================================================================
+5. DECISÕES TÉCNICAS IMPORTANTES
+================================================================================
+- PowerShell: sempre usar "cmd /c" antes de comandos npm/npx
+- Cores: #60a5fa (azul accent), #171717 (background escuro)
+- Fontes: Inter (corpo) + Cormorant Garamond (títulos)
+- Imagens: Unsplash URLs diretas (não locais)
+- Sidebar flutuante: aparece no hover com ícones + tooltip
+- Traduções: sistema CSS-only com data-i18n + objeto JS
+
+================================================================================
+6. PRÓXIMOS PASSOS (PARA AMANHÃ)
+================================================================================
+1. ABRIR oliveira-premium.html no navegador para testar todos os efeitos
+2. Corrigir quaisquer problemas encontrados (imagens, links, animações)
+3. Ajustar timing das animações e sensibilidade do parallax
+4. Testar responsividade (mobile/tablet/desktop)
+5. Otimizar performance (lazy load imagens, reduzir CSS se necessário)
+6. Considerar adicionar transições suaves entre seções
+
+================================================================================
+7. COMANDOS ÚTEIS
+================================================================================
+# Abrir o site no navegador (Windows):
+start D:\siteadvocacia\oliveira-premium.html
+
+# Navegar para a pasta:
+cd D:\siteadvocacia
+
+# Ver arquivos:
+dir D:\siteadvocacia\*.html
+
+================================================================================
+
+
+================================================================================
+FIM DO DOCUMENTO - Bom descanso! 🚀
+================================================================================
